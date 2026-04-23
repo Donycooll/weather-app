@@ -3,6 +3,10 @@
   font-family: "Cairo", sans-serif;
 }
 
+body {
+  background-color: #00008b;
+}
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -36,4 +40,20 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+@font-face {
+  font-family: changa;
+  src: url(../public/fonts/Changa/Changa-Regular.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: changa;
+  src: url(../public/fonts/Changa/Changa-SemiBold.ttf);
+  font-weight: 600;
+}
+@font-face {
+  font-family: changa;
+  src: url(../public/fonts/Changa/Changa-Bold.ttf);
+  font-weight: 700;
 }

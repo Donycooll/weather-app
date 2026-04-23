@@ -1,8 +1,8 @@
 {
-  "short_name": "DNA ERP SYSTEM",
-  "name": "DNA ERP SYSTEM",
+  "short_name": "Weather App",
+  "name": "Weather Application",
   "icons": [
-    
+    "./images/app-logo.png"
   ],
   "start_url": ".",
   "display": "standalone",
